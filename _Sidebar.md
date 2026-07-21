@@ -13,7 +13,7 @@
 <details>
   <summary>[[Sample Scripts]]</summary>
 
-</details
+</details>
 <details>
   <summary>[[Scheduling Scripts]]</summary>
 
