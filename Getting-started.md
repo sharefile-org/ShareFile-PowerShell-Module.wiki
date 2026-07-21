@@ -4,12 +4,12 @@
 ##### Step 1: .NET
 The PowerShell SDK includes two modules: `ShareFile` and `ShareFile-Core`. They provide the same functionality, but differ in what versions of PowerShell they support.
 * The `ShareFile` module requires [Net Framework 4.8 or later](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48). This [Microsoft article](https://msdn.microsoft.com/en-us/library/hh925568%28v=vs.110%29.aspx) explains how to check which version you currently have installed or you can go to [this site](http://smallestdotnet.com/) that will detect what version you have automatically.
-* The `ShareFile-Core` module requires [Net 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). This [Microsoft article](https://learn.microsoft.com/en-us/dotnet/core/install/how-to-detect-installed-versions?pivots=os-windows) explains how to check which version(s) you have available.
+* The `ShareFile-Core` module requires [Net 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). This [Microsoft article](https://learn.microsoft.com/en-us/dotnet/core/install/how-to-detect-installed-versions?pivots=os-windows) explains how to check which version(s) you have available.
 
 ##### Step 2: PowerShell version
 The two different modules support different versions of PowerShell:
 * The `ShareFile` module supports [PowerShell 5.X](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_windows_powershell_5.1).
-* The `ShareFile-Core` module supports [PowerShell 7+](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.4).
+* The `ShareFile-Core` module supports [PowerShell 7.6+](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.6).
 
 You can check your current version by running the following command from within PowerShell (make sure the number under Major meets the minimum requirement):
 
@@ -19,6 +19,8 @@ You can check your current version by running the following command from within 
 
 ##### Step 3: WebView2 runtime
 The WebView2 runtime is required for the authentication popup window to work properly when initially logging into your ShareFile account via the PowerShell SDK. The runtime can be installed from [here](https://developer.microsoft.com/en-us/microsoft-edge/webview2/?form=MA13LH).
+
+The version of the runtime must have the third number be greater than or equal to `4078` (`X.Y.4078.Z`). For example; `150.0.4078.83`.
 
 ##### Step 4: Install PowerShell SDK
 Once you have the pre-requisites, you can install the ShareFile SDK from [here](https://github.com/sharefile-org/ShareFile-PowerShell-Module/releases).
