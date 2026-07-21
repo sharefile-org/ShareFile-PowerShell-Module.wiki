@@ -1,28 +1,28 @@
-* <details>
+<details>
   <summary>[[Home]]</summary>
 
-  </details>
-* <details>
+</details>
+<details>
   <summary>[[Getting Started]]</summary>
 
-  </details>
-* <details>
+</details>
+<details>
   <summary>[[Manual Installation]]</summary>
 
-  </details>
-* <details>
+</details>
+<details>
   <summary>[[Sample Scripts]]</summary>
 
-  </details
-* <details>
+</details
+<details>
   <summary>[[Scheduling Scripts]]</summary>
 
-  </details>
-* <details>
+</details>
+<details>
   <summary>[[Syncing Files]]</summary>
 
-  </details>
-* <details>
+</details>
+<details>
   <summary>[[Feature Requests]]</summary>
 
-  </details>
+</details>
