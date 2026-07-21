@@ -1,3 +1,6 @@
+<details>
+  <summary></summary>
+
 * [[Home]]
 * [[Getting Started]]
 * [[Manual Installation]]
@@ -5,3 +8,5 @@
 * [[Scheduling Scripts]]
 * [[Syncing Files]]
 * [[Feature Requests]]
+
+</details>
