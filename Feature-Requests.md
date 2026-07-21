@@ -1,1 +1,1 @@
-https://sharefile.ideas.aha.io/
+For feature requests, please use the main ShareFile Ideas site at https://sharefile.ideas.aha.io/
